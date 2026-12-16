@@ -1,0 +1,37 @@
+{
+  "item": {
+    "id": "979855813564",
+    "restype": "watchface",
+    "name": "小懒猫 | Lazy cat",
+    "description": "简介\n一只趴在柜子上发呆的猫，陪你慢慢看时间。猫尾巴轻轻左右摆动，2秒一个来回。猫罐头代表剩余电量，食物随电量减少；低于 20% 时变为深红色提醒。",
+    "preview": [
+      "media/05_runtime_800x800_4s.gif",
+      "media/03_front_1200x1200.png",
+      "media/04_details_1200x900.png"
+    ],
+    "icon": "media/02_icon_192.png",
+    "cover": "media/01_cover_1200x800.png",
+    "author": [
+      {
+        "name": "jiubao",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10": {
+      "version": "0.0.0",
+      "file_name": "downloads/20261215_Cat.face",
+      "versionCode": 0
+    },
+    "xmb11": {
+      "version": "0.0.0",
+      "file_name": "downloads/20261215_Cat.face",
+      "versionCode": 0
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
